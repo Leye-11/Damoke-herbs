@@ -474,7 +474,7 @@ html {
 
 
 .about-section {
-  padding: clamp(64px, 8vw, 112px) 6%;
+  padding: clamp(76px, 9vw, 124px) 3.5%;
   background: #ffffff;
   color: #263d2b;
   scroll-margin-top: 110px;
@@ -485,7 +485,7 @@ html {
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   align-items: center;
   gap: clamp(36px, 7vw, 96px);
-  max-width: 1160px;
+  max-width: 1220px;
   margin: 0 auto;
 }
 
@@ -536,7 +536,7 @@ html {
   margin-bottom: 24px;
   color: #163a1e;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: clamp(2.4rem, 4vw, 3.8rem);
+  font-size: clamp(2.8rem, 4.5vw, 4.2rem);
   font-weight: 500;
   line-height: 1.08;
 }
@@ -549,13 +549,13 @@ html {
 .about-copy > p:not(.about-eyebrow) {
   margin-bottom: 16px;
   color: #59685a;
-  font-size: 1.05rem;
-  line-height: 1.8;
+  font-size: 1.15rem;
+  line-height: 1.75;
 }
 
 .about-copy .about-intro {
   color: #344b37;
-  font-size: 1.2rem;
+  font-size: 1.3rem;
   font-weight: 600;
   line-height: 1.6;
 }
@@ -569,7 +569,7 @@ html {
   border-radius: 999px;
   background: #1b4332;
   color: #ffffff;
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   font-weight: 700;
   text-decoration: none;
   transition: background-color 0.2s ease, transform 0.2s ease;
@@ -594,7 +594,7 @@ html {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 28px;
-  max-width: 1160px;
+  max-width: 1220px;
   margin: clamp(52px, 7vw, 88px) auto 0;
   padding-top: 28px;
   border-top: 1px solid #e6e9df;
@@ -616,12 +616,12 @@ html {
 .about-value strong {
   color: #1b4332;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.25rem;
+  font-size: 1.35rem;
 }
 
 .about-value p {
   color: #687568;
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   line-height: 1.6;
 }
 
@@ -891,7 +891,7 @@ html {
 
 @media (max-width: 620px) {
   .about-section {
-    padding: 56px 20px;
+    padding: 64px 20px;
   }
 
   .about-inner {
